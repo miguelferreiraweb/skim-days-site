@@ -1,0 +1,1 @@
+{"run":"GFS 2026-12-12 12Z","run_id":"2026121212","engine":"v18.7","waves":{"available":["copernicus","gfs"],"default":"copernicus","coverage":{"gfs":1.0,"copernicus":1.0}},"spots":253,"inputs":"32d4b6d941244222ee43e7093dcceb9d5864e0ae"}
